@@ -1,8 +1,8 @@
-# Home
+## Home
 - [Home](https://github.com/Stohanzl-Studios/Programming-Hut/wiki)
 
-# Documentation
+#x Documentation
 - [Quick Start](https://github.com/Stohanzl-Studios/Programming-Hut/wiki)
 
-# Changelist
+## Changelist
 - [1.0.0](https://github.com/Stohanzl-Studios/Programming-Hut/wiki)
